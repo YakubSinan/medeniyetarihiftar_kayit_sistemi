@@ -60,4 +60,8 @@ https://vercel.com
 https://ap.www.namecheap.com
 https://dashboard.render.com
 https://console.firebase.google.com/project
+https://medeniyetarihiftar.vercel.app/
+https://medeniyetarihiftar.vercel.app/admin
+https://medeniyetarihiftar.vercel.app/scanner
+
 
