@@ -1,0 +1,49 @@
+.success-card {
+  text-align: center;
+}
+
+.success-icon {
+  font-size: 60px;
+  margin: 10px 0 20px 0;
+}
+
+.success-name {
+  color: #f6d989;
+  font-size: 20px;
+  margin-bottom: 25px;
+  font-family: 'Playfair Display', serif;
+}
+
+.success-info-box {
+  background: rgba(153, 118, 38, 0.105);
+  border: 1px solid #f6d98937;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 0 0 25px 0;
+}
+
+.success-info-text {
+  color: rgb(255, 255, 255);
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.success-email {
+  color: #f6d989;
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 12px;
+  word-break: break-all;
+}
+
+.success-spam-note {
+  color: rgba(251, 91, 91, 0.738);
+  font-size: 13px;
+  margin: 0;
+}
+
+.success-reminder {
+  color: rgba(255, 255, 255, 0.996);
+  font-size: 14px;
+  line-height: 1.6;
+}

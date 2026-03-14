@@ -1,0 +1,6 @@
+
+body {
+  margin: 0;       /* Entfernt den weißen Rand außen */
+  padding: 0;
+  background-color: #050a14; /* Damit es beim Laden dunkel bleibt */
+}

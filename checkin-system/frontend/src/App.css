@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Katibeh&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+html, body {
+  background-color: #1f264f;
+  margin: 0;
+  padding: 0;
+}
+
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-family: 'Playfair Display', serif;
+  background-color: #1f264f;
+}
+
+.registration-card {
+  position: relative;
+  z-index: 1;
+  background-color: #94a3ff;
+  max-width: 500px;
+  padding: 10px;
+  width: 90%;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.logo {
+  display: block;
+  height: auto;
+  object-fit: cover;
+  width: calc(100% + 200px);
+  max-width: none;
+  margin-top: -100px;
+  margin-left: -100px;
+  margin-right: -100px;
+  margin-bottom: -90px;
+}
+
+/* Schleier */
+.registration-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 120%;
+  height: 100%;
+  background: rgba(2, 6, 29, 0.799);
+  z-index: 1;
+}
+
+/* Text VOR dem Schleier */
+.registration-card > * {
+  position: relative;
+  z-index: 2;
+}
+
+.event-title {
+  text-align: center;
+  color: #fcfbf9;
+  font-family: 'Playfair Display', serif;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-top: 0px;
+  margin-bottom: 0px;
+  border-bottom: 1px solid rgba(216, 210, 192, 0.906);
+  padding-bottom: 20px;
+}
+
+.title {
+  color: #616125;
+  text-align: center;
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-family: 'Playfair Display', serif;
+}
+
+.form-group {
+  margin-bottom: 32px;
+}
+
+.form-group label {
+  display: block;
+  color: #ffffffd0;
+  margin-bottom: 10px;
+  font-weight: 600;
+  font-size: 18px;
+  font-family: 'Playfair Display', serif;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 10px;
+  background-color: rgba(76, 84, 102, 0.4);
+  border: 1px solid rgba(82, 65, 10, 0.01);
+  border-radius: 0px;
+  color: rgb(251, 246, 246);
+  font-size: 18px;
+  font-family: 'Playfair Display', serif;
+  box-sizing: border-box;
+}
+
+.form-group select option {
+  background-color: #1f264f;
+  color: white;
+}
+
+
+.form-group select:focus {
+  outline: none;
+  background-color: rgba(0, 0, 0, 0.344);
+}
+
+.submit-btn {
+  width: 100%;
+  background: linear-gradient(45deg, #54400c) !important;
+  color: white;
+  font-weight: bold;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: transform 0.2s;
+  font-family: 'Playfair Display', serif;
+}
+
+.submit-btn:hover {
+  transform: scale(1.01);
+}
+
+.submit-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
